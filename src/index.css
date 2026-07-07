@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #fff;
+  /* background: #242424; */
+  /* display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh; */
+}
+
+/* .actif {
+  background: rgb(59, 59, 235);
+  color: white;
+} */
